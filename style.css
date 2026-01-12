@@ -1,0 +1,152 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+
+
+
+
+
+h1 {
+    color: white;
+    margin-left: 30px;
+}
+
+
+
+
+
+
+
+p {
+    color: ;
+    margin-left: ;
+}
+
+
+
+
+
+
+
+
+
+
+.header {
+
+    background-color: brown;
+    box-sizing: border-box;
+    border-bottom: 5px solid rgb(255, 217, 0);
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    align-items: center;
+
+
+}
+
+
+
+
+
+
+
+
+
+.nav-container {
+    justify-content: space-between;
+    display: auto;
+    margin-right: 30px;
+    align-items: center;
+    color: white;
+}
+
+
+
+
+ul {
+    display: flex;
+    gap: 10px;
+
+}
+
+
+
+
+
+
+
+
+
+
+.main {
+    background-color: white;
+    height: 100vh;
+}
+
+
+
+
+
+
+
+
+
+
+.main-container{
+    background-color: rgba(128, 128, 128, 0.055);
+    height: 50px;
+    display: flex;
+    align-items: center;
+   
+    
+
+}
+
+
+
+
+
+
+
+
+
+
+ {
+    display: auto;
+    margin-right: 20px;
+    line-height: 50px;
+}
+
+
+
+
+
+
+
+.main-container {
+   
+   
+   
+    justify-content: space-between;
+    height: 80px;
+    align-items: center;
+   
+}
+
+
+
+
+
+
+
+
+
+body {
+    background-color: rgba(128, 128, 128, 0.418);
+    
+}
